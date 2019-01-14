@@ -14,7 +14,6 @@ Antigua and Barbuda and Norway have been the main stakeholders in the project, w
 A Steering Committee was created consisting of representatives from Antigua and Barbuda, IMO and Norway, and chaired by the IMO Secretariat, for a proper conducting, monitoring of the project and maintaining a good cooperation among the members. Three meetings have been held since the projected started.
 
 ***
-![](https://shiprep.no/ShipRepWebUI/Images/Login/partner_kystverket.png)
-[IMO](http://www.imo.org/en/Pages/Default.aspx)
-[NCA](https://kystverket.no/en)
-[Antigua](https://www.abregistry.ag/)
+<a href="https://kystverket.no/en"><img src="https://shiprep.no/ShipRepWebUI/Images/Login/partner_kystverket.png" align="left" height="200" width="300" ></a>
+<a href="http://www.imo.org/en/Pages/Default.aspx"><img src="http://www.hamannag.com/wp-content/uploads/2018/08/IMO_Banner_630x420.png" align="left" height="200" width="300" ></a>
+<a href="https://www.abregistry.ag/"><img src="https://www.superyachtservicesguide.com/uploads/assets/tn/tn_ADOMS%20LOgo.png" align="left" height="200" width="300" ></a>

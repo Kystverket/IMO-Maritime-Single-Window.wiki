@@ -5,4 +5,4 @@ The project was designed to facilitate the implementation of a MSW in Antigua an
 
 Antigua and Barbuda and Norway have been the main stakeholders in the project, where Norway has provided in-kind and financial support to the beneficiary country, Antigua and Barbuda, and IMO has assumed a coordination role between the two countries by providing administrative assistance to the parties during the project timeline. 
 
-A Steering Committee was established consisting of representatives from Antigua and Barbuda, IMO and Norway, and chaired by the IMO Secretariat, for a proper conducting, monitoring of the project and maintaining a good cooperation among the members. Three meetings have been held since the projected started.
+A Steering Committee was created consisting of representatives from Antigua and Barbuda, IMO and Norway, and chaired by the IMO Secretariat, for a proper conducting, monitoring of the project and maintaining a good cooperation among the members. 

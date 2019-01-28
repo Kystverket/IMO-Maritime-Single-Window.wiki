@@ -1,5 +1,5 @@
 [MSW Concept](https://github.com/Fundator/IMO-Maritime-Single-Window/wiki#what-is-the-imo-maritime-single-window) <br>
-[the Project](https://github.com/Fundator/IMO-Maritime-Single-Window/wiki/The-Project#the-project) <br>
+[The Project](https://github.com/Fundator/IMO-Maritime-Single-Window/wiki/The-Project#the-project) <br>
 [Generic MSW](https://github.com/Fundator/IMO-Maritime-Single-Window/wiki/Generic-Maritime-Single-Window) <br>
 [Future extensions](https://github.com/Fundator/IMO-Maritime-Single-Window/wiki/Future-extensions) <br>
 <br>

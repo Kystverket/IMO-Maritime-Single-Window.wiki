@@ -6,5 +6,5 @@ The use of publicly available Open Source software has been essential during the
 
 In order to facilitate the implementation of the amendments to the Annex of the FAL Convention adopted by FAL 40, and to encourage the establishment of MSW systems globally, Norway has decided to make available the generic source code, for the MSW system established in collaboration with Antigua and Barbuda available on the web-based hosting service GitHub.  IMO Member States may consider to use the generic source code for, the development of a national MSW system.
 
-The MSW system can be accessed on the [demo site](https://imo-msw-public-test.azurewebsites.net/) (password protected):
+The MSW system can be accessed on the [demo site](https://imo-msw-public-test.azurewebsites.net/) (password protected)
 

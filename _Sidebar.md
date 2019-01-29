@@ -3,5 +3,5 @@
 [Generic MSW](https://github.com/Fundator/IMO-Maritime-Single-Window/wiki/Generic-Maritime-Single-Window) <br>
 [Future extensions](https://github.com/Fundator/IMO-Maritime-Single-Window/wiki/Future-extensions) <br>
 <br>
-<a href="https://imo-msw-demo01.azurewebsites.net/assets/files/imo_msw_guide.pdf" target="_blank">User Guide</a>
-siste <br>
+<a href="https://imo-msw-demo01.azurewebsites.net/assets/files/imo_msw_guide.pdf" target="_blank">Preliminary User Guide </a>
+(PDF) <br>

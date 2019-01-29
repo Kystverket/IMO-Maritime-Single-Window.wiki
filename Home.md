@@ -7,3 +7,4 @@ The developments of such systems is both complex and costly and the FAL Committe
 ![Generic Maritime Single Window](https://user-images.githubusercontent.com/34946420/51120701-f8428680-1815-11e9-81e2-74f0d26182ee.png)
 <p><p>
 [More on Single Window](https://en.wikipedia.org/wiki/Single-window_system)
+[More on Single Window](https://en.wikipedia.org/wiki/Single-window_system)

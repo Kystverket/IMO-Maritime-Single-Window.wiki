@@ -6,8 +6,6 @@ The International Maritime Organization Facilitation Committee (IMO FAL) has ado
 The developments of such systems is both complex and costly and the FAL Committee has encouraged States advanced in Maritime Single Window (MSW) implementation to cooperate in exchanging know-how and experiences with other Member States seeking assistance in developing their MSW. <p>
 ![Generic Maritime Single Window](https://user-images.githubusercontent.com/34946420/51120701-f8428680-1815-11e9-81e2-74f0d26182ee.png)
 <p><p>
-[Open-source](https://opensource.org/)
 
 [More on Single Window](https://en.wikipedia.org/wiki/Single-window_system)
 
-[More on Single Window](https://en.wikipedia.org/wiki/Single-window_system)

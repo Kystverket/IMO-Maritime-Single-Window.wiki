@@ -3,7 +3,7 @@
 [Generic MSW](https://github.com/Fundator/IMO-Maritime-Single-Window/wiki/Generic-Maritime-Single-Window) <br>
 [Future extensions](https://github.com/Fundator/IMO-Maritime-Single-Window/wiki/Future-extensions) <br>
 <br>
-[WIKI - MSW tech doc.pdf](https://github.com/Fundator/IMO-Maritime-Single-Window/files/2861904/WIKI.-.MSW.tech.doc.pdf)
+[a look under the hood](https://github.com/Fundator/IMO-Maritime-Single-Window/files/2861904/WIKI.-.MSW.tech.doc.pdf)
 <br>
 <a href="https://imo-msw-demo01.azurewebsites.net/assets/files/imo_msw_guide.pdf" target="_blank">Preliminary User Guide </a>
 (PDF) <br>

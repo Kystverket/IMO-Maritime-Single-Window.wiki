@@ -63,8 +63,12 @@ This workflow handles building, pushing Docker images, and deploying container a
 2. These images are pushed to the Azure Container Registry via Azure CLI.
 3. The backend and frontend container apps are deployed with these images. 
 
+![diagram-export-16 7 2024-10_09_22](https://github.com/user-attachments/assets/72deef8b-f6ac-40f6-ad0c-d7e1620ab619)
+
+
 ### 3. Destroy Infrastructure
 
 For destroying the infrastructure to a corresponding Terraform workspace you can trigger the process manually from the Actions tab.
 
 **NOTE**: This workflow is also triggered by code changes that are pushed in the `.github/workflows/destroy_infra.yaml` file. The default workspace in this case is dev-preview. 
+

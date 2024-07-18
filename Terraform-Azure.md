@@ -9,9 +9,9 @@ This guide explains how our Terraform and GitHub Actions setup works to deploy a
 It is required that you have a seperate resource group to store the terraform states.
 
 In Azure:
-* **Resource group**: rg-imo-msw-terraform-common
-  * **Storage account**: stimomswterraform
-    * **Container**: tfstates
+* **Resource group**: _rg-imo-msw-terraform-common_
+  * **Storage account**: _stimomswterraform_
+    * **Container**: _tfstates_
 
 ## Terraform Setup
 

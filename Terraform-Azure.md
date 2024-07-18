@@ -6,7 +6,7 @@ This guide explains how our Terraform and GitHub Actions setup works to deploy a
 
 ## Prerequisites 
 
-It is required that you have a seperate resource group to store the terraform states.
+It is required that you have a seperate resource group to store the terraform states. The names of the resource group and the resources are used in the terraform file provided in this repository. 
 
 In Azure:
 * **Resource group**: _rg-imo-msw-terraform-common_

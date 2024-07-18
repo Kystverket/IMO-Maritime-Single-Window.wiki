@@ -72,3 +72,6 @@ For destroying the infrastructure to a corresponding Terraform workspace you can
 
 **NOTE**: This workflow is also triggered by code changes that are pushed in the `.github/workflows/destroy_infra.yaml` file. The default workspace in this case is dev-preview. 
 
+## Architecture of IMO-MSW Deployment
+
+![diagram-export-18 7 2024-12_41_39](https://github.com/user-attachments/assets/f1d16481-6d89-4e97-9a6a-b1d0731845b1)

@@ -13,6 +13,8 @@ In Azure portal:
   * **Storage account**: _stimomswterraform_
     * **Container**: _tfstates_
 
+//**TODO**: Explain the Managed Identity Federated credentials for linking a repository to the Azure Identity. Subscription -> Resource Group -> Managed Identity -> Federated credentials 
+
 ## Terraform Setup
 
 ### Variables, Local, and Backend Configuration

@@ -28,13 +28,24 @@ IMO-Maritime-Single-Window/
 
 In `main.tf` we start by defining the local variables and setting up the Terraform backend configuration. This includes specifying the Azure Resource Group, Storage Account, and Container used to store the Terraform state files:
 
-* `env` and `alphabetical_env` variables capture the current terraform workspace.
+* The envionment variables `env` and `alphabetical_env` capture the current terraform workspace.
 * The backend configuration specifies where the Terraform state files are stored.
 
 In `variables.tf` we configure:
 
-* The location of the Azure environment
-* The application name
+* The location of the Azure environment.
+* The application name.
+
+Both the application name and the environment variables defines the names of the resources used to build to app environment in Azure. 
+
+## Github Actions Workflows
+
+The overall workflow for a given terraform workspace chosen manually before running the actions:
+1. Deploy the Terraform infrastructure to Azure
+2. Build and push frontend and backend images to the container registry, and deploy the images to the respective container apps.
+3. If necessary, destroy every resource and resource group corresponding to the given workspace.
+
+### Terraform Infrastructure Workflow
 
 
 

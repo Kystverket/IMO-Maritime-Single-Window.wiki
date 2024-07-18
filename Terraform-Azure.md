@@ -8,7 +8,7 @@ This guide explains how our Terraform and GitHub Actions setup works to deploy a
 
 It is required that you have a seperate resource group to store the terraform states. The names of the resource group and the resources are used in the terraform file provided in this repository. 
 
-In Azure:
+In Azure portal:
 * **Resource group**: _rg-imo-msw-terraform-common_
   * **Storage account**: _stimomswterraform_
     * **Container**: _tfstates_
@@ -16,8 +16,25 @@ In Azure:
 ## Terraform Setup
 
 ### Variables, Local, and Backend Configuration
+```
+IMO-Maritime-Single-Window/
+├── BuildFrontend.bat
+├── CONTRIBUTING.md
+├── terraform
+│   ├── modules
+│   ├── main.tf
+│   ├── variables.tf
+```
 
-First
-We start by defining the local variables and setting up the Terraform backend configuration. This includes specifying the Azure Resource Group and Storage Account used to store the Terraform state files. This has to be created manually in Azure before running the terraform files. 
+In `main.tf` we start by defining the local variables and setting up the Terraform backend configuration. This includes specifying the Azure Resource Group, Storage Account, and Container used to store the Terraform state files:
+
+* `env` and `alphabetical_env` variables capture the current terraform workspace.
+* The backend configuration specifies where the Terraform state files are stored.
+
+In `variables.tf` we configure:
+
+* The location of the Azure environment
+* The application name
+
 
 

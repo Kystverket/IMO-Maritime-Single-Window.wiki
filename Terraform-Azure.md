@@ -50,3 +50,11 @@ The overall workflow for a given terraform workspace chosen manually before runn
 The GitHub Actions workflow automates the Terraform deployment process manually from the Actions tab selecting a workspace. 
 
 **NOTE**: This workflow is also triggered by code changes that are pushed in the `terraform/` folder and the `.github/workflows` folder. 
+
+### Docker Build, Push, and Deploy Workflow
+
+This workflow handles building, pushing Docker images, and deploying container apps. 
+1. Docker CLI og Docker Buildx are used to build Docker images. During the initial build of the backend image, the Azure Database for PostgreSQL is populated running the [SQL-script](https://github.com/Kystverket/IMO-Maritime-Single-Window/blob/master/IMOMaritimeSingleWindow/Server/SqlScripts/Create_and_populate_DB.sql) 
+2. These images are pushed to the Azure Container Registry via Azure CLI.
+3. The backend and frontend container apps are deployed with these images. 
+

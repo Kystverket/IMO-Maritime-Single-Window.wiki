@@ -20,8 +20,8 @@ In Azure portal:
 IMO-Maritime-Single-Window/
 ├── BuildFrontend.bat
 ├── CONTRIBUTING.md
-├── terraform
-│   ├── modules
+├── terraform/
+│   ├── modules/
 │   ├── main.tf
 │   ├── variables.tf
 ```

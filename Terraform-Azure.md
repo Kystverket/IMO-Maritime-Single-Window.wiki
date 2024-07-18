@@ -41,11 +41,12 @@ Both the application name and the environment variables defines the names of the
 ## Github Actions Workflows
 
 The overall workflow for a given terraform workspace chosen manually before running the actions:
-1. **Infrastructure**: Deploy the Terraform infrastructure to Azure
+1. **Deploy Infrastructure**: Deploy the Terraform infrastructure to Azure
 2. **Deploy Images**: Build and push frontend and backend images to the container registry, and deploy the images to the respective container apps.
 3. **Destroy**: If necessary, destroy every resource and resource group corresponding to the given workspace.
 
 ### Terraform Infrastructure Workflow
 
+The GitHub Actions workflow automates the Terraform deployment process manually from the Actions tab selecting a workspace. 
 
-
+**NOTE**: This workflow is also triggered by code changes that are pushed in the `terraform/` folder and the `.github/workflows` folder. 

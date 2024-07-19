@@ -15,9 +15,13 @@ In Azure portal:
     * **Container**: _tfstates_
 
 #### User-Assigned Managed Identity for Github Actions
-Grant permissions to allow Github actions to connect to Azure. 
+To enable GitHub Actions to connect to Azure securely, you need to grant the appropriate permissions using a User-Assigned Managed Identity.
 
-For a detailed explanation please follow this [guide](https://yourazurecoach.com/2022/12/29/use-github-actions-with-user-assigned-managed-identity/) and/or the official Microsoft [guide](https://learn.microsoft.com/en-us/azure/developer/github/connect-from-azure?tabs=azure-portal%2Clinux)
+For detailed instructions, refer to the following guides:
+
+* [Microsoft Documentation: Using GitHub Actions for Infrastructure as Code](https://learn.microsoft.com/en-us/devops/deliver/iac-github-actions)
+* [Microsoft Documentation: Connecting GitHub Actions to Azure](https://learn.microsoft.com/en-us/azure/developer/github/connect-from-azure?tabs=azure-portal%2Clinux)
+* [Your Azure Coach: Using GitHub Actions with User-Assigned Managed Identity](https://yourazurecoach.com/2022/12/29/use-github-actions-with-user-assigned-managed-identity/)
 
 ## Terraform Setup
 

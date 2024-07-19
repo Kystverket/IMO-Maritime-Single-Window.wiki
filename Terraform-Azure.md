@@ -6,6 +6,7 @@ This guide explains how our Terraform and GitHub Actions setup works to deploy a
 
 ## Prerequisites 
 
+#### Resource group for storing the Terraform states
 It is required that you have a seperate resource group to store the Terraform states. The names of the resource group and the resources are used in the Terraform file provided in this repository. 
 
 In Azure portal:
@@ -13,7 +14,10 @@ In Azure portal:
   * **Storage account**: _stimomswterraform_
     * **Container**: _tfstates_
 
-//**TODO**: Explain the Managed Identity Federated credentials for linking a repository to the Azure Identity. Subscription -> Resource Group -> Managed Identity -> Federated credentials 
+#### User-Assigned Managed Identity for Github Actions
+Grant permissions to allow Github actions to connect to Azure. 
+
+For a detailed explanation please follow this [guide](https://yourazurecoach.com/2022/12/29/use-github-actions-with-user-assigned-managed-identity/) and/or the official Microsoft [guide](https://learn.microsoft.com/en-us/azure/developer/github/connect-from-azure?tabs=azure-portal%2Clinux)
 
 ## Terraform Setup
 

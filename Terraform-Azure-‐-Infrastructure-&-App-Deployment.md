@@ -60,7 +60,7 @@ In `variables.tf` we configure:
 
 ## Github: App-name & Environment
 
-To configure the application name, specify it in `variables.tf` as noted previously, and also set it in GitHub's variables with variable name `APP_NAME`. If this variable is not defined in GitHub, the default application name `imo-msw` will be applied. Therefore, it is important to ensure that the application name in `variables.tf` and the Github variable (default or set) is the same. 
+To configure the application name, specify it in `variables.tf` as noted previously, and also set it in GitHub's variables with variable name `APP_NAME`. If this variable is not defined in GitHub, the default application name `imo-msw` will be applied. Therefore, it is important to ensure that the application name in `variables.tf` and the Github variable, default or set, is the same. 
 
 # Github Actions Workflows
 

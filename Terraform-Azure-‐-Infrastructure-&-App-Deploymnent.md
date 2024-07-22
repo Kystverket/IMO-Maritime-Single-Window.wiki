@@ -36,7 +36,7 @@ IMO-Maritime-Single-Window/
 
 In `main.tf` we start by defining the local variables and setting up the Terraform backend configuration. This includes specifying the Azure Resource Group, Storage Account, and Container used to store the Terraform state files:
 
-* The envionment variables `env` and `alphabetical_env` capture the current Terraform workspace.
+* The envionment variable `env` captures the current Terraform workspace.
 * The backend configuration specifies where the Terraform state files are stored.
 
 In `variables.tf` we configure:

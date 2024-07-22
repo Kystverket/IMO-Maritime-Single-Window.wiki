@@ -5,7 +5,7 @@ This guide explains how our Terraform and GitHub Actions setup works to deploy a
 # Prerequisites 
 
 ### Resource group for storing the Terraform states
-For storing the Terraform states, we have decided to store them in a seperate resource group in Azure. 
+For storing the Terraform states, we have decided to use a seperate resource group in Azure. 
 
 This setup is explained in the following resources:
 * [Backend Configuration](https://developer.hashicorp.com/terraform/language/settings/backends/azurerm)

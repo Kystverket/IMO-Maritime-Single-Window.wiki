@@ -103,7 +103,7 @@ on:
   # If you want to run the actions automatically on push to the main/master branch, uncomment:
   # push:
   #   branches: 
-  #     - master
+  #     - your_branch_name
   #   paths:
   #     - 'terraform/**'
   #     - '.github/workflows/**'

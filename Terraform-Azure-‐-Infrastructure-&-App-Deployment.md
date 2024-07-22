@@ -65,7 +65,27 @@ The overall workflow for a given Terraform workspace chosen manually before runn
 
 The GitHub Actions workflow automates the Terraform deployment process manually from the Actions tab selecting a workspace. 
 
-**NOTE**: This workflow is also triggered by code changes that are pushed in the `terraform/` folder and/or the `.github/workflows` folder. The default workspace in this case is dev-preview.  
+**NOTE**: This workflow can also be triggered by code changes that are pushed in the `terraform/` folder and/or the `.github/workflows` folder. The default workspace in this case is dev-preview. To enable this, please uncomment: 
+```
+on:
+  # If you want to run the actions automatically on push to the main/master branch, uncomment:
+  # push:
+  #   branches: 
+  #     - master
+  #   paths:
+  #     - 'terraform/**'
+  #     - '.github/workflows/**'
+  workflow_dispatch:
+    inputs:
+      workspace:
+        description: Choose the terraform workspace
+        type: choice
+        required: true
+        options:
+          - dev-preview
+          - dev
+          - prod
+```
 
 ## 2. Docker Build, Push, and Deploy Workflow
 

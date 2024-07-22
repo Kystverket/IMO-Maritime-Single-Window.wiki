@@ -83,16 +83,7 @@ on:
   #   paths:
   #     - 'terraform/**'
   #     - '.github/workflows/**'
-  workflow_dispatch:
-    inputs:
-      workspace:
-        description: Choose the terraform workspace
-        type: choice
-        required: true
-        options:
-          - dev-preview
-          - dev
-          - prod
+...
 ```
 
 ## 2. Docker Build, Push, and Deploy Workflow

@@ -12,6 +12,8 @@ In Azure portal:
   * **Storage account**: _stimomswterraform_
     * **Container**: _tfstates_
 
+These variables should match the variables in the `IMO-Maritime-Single-Window/.env.backend` file as well. 
+
 ### User-Assigned Managed Identity for Github Actions
 To enable GitHub Actions to connect to Azure securely, you need to grant the appropriate permissions using a User-Assigned Managed Identity.
 

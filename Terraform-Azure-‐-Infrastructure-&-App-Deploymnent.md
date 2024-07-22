@@ -21,9 +21,9 @@ For detailed instructions, refer to the following guides:
 * [Microsoft Documentation: Connecting GitHub Actions to Azure](https://learn.microsoft.com/en-us/azure/developer/github/connect-from-azure?tabs=azure-portal%2Clinux)
 * [Your Azure Coach: Using GitHub Actions with User-Assigned Managed Identity](https://yourazurecoach.com/2022/12/29/use-github-actions-with-user-assigned-managed-identity/)
 
-# Terraform Setup
+# Setup
 
-## Variables, Local, and Backend Configuration
+## Terraform: Variables and Backend Configuration
 ```
 IMO-Maritime-Single-Window/
 ├── BuildFrontend.bat

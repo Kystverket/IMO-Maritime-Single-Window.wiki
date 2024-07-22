@@ -102,7 +102,7 @@ To enable automatic triggers on push changes, please uncomment the commented sec
 
 ## 3. Destroy Infrastructure
 
-For destroying the infrastructure to a corresponding Terraform workspace you can trigger the process manually from the Actions tab.
+For destroying the infrastructure to a corresponding Terraform workspace you can trigger the process manually from the Actions tab. This YAML file is located in `workflows/destroy_infra.yaml`.
 
 # Architecture of IMO-MSW Deployment
 

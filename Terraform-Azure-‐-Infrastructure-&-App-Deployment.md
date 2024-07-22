@@ -31,7 +31,7 @@ For detailed instructions, refer to the following guides:
 * [Microsoft Documentation: Using GitHub Actions for Infrastructure as Code](https://learn.microsoft.com/en-us/devops/deliver/iac-github-actions)
 * [Microsoft Documentation: Connecting GitHub Actions to Azure](https://learn.microsoft.com/en-us/azure/developer/github/connect-from-azure?tabs=azure-portal%2Clinux)
 
-It is important to note that the environment in the GitHub Action Workflow YAML files includes `dev-preview` as default as the environment. Therefore, ensure you have set an environment name like that, or you can change the environment to correspond with the one you set in Azure when creating the Federated Credential.
+It is important to note that the environment in the GitHub Action Workflow YAML files in `.github/workflows/` is set to `dev-preview`. Therefore, ensure you have set an environment name like that, or you can change the environment to correspond with the one you set in Azure when creating the Federated Credential.
 
 **NOTE**: The Github Worklflows assume that you have set the Azure IDs as variables in GitHub, not secrets in GitHub.
 
@@ -56,7 +56,7 @@ In `variables.tf` we configure:
 **Both the environment variable `env` in `main.tf` and the application name `app` in `variables.tf` define the names of the resources used to build the app environment in Azure.** 
 
 ## Github: App-name & Environment
-
+#### Defining the app name
 To configure the application name, specify it in `variables.tf` as noted previously, and also set it in GitHub's variables with variable name `APP_NAME`. If this variable is not defined in GitHub, the default application name `imo-msw` will be applied as specified in `.github/workflows/build_and_push_images.yaml`:
 ```
 ...
@@ -70,6 +70,21 @@ To configure the application name, specify it in `variables.tf` as noted previou
 ``` 
 
 Therefore, it is important to ensure that the application name in `variables.tf` and the Github variable, default or set, is the same. 
+
+#### Defining the environment
+In all three YAML files in `.github/workflows/` you need to specify the environment:
+
+```
+...
+jobs:
+  terraform:
+    name: 'Terraform'
+    runs-on: ubuntu-latest
+    environment: dev-preview
+...
+```
+
+This environment must correspond to the environment you specified in the Federated Credentials.
 
 # Github Actions Workflows
 

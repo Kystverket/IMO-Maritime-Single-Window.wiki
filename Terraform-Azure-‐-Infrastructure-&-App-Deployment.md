@@ -96,7 +96,7 @@ This workflow (`workflows/build_and_push_images.yaml`) handles building, pushing
 2. These images are pushed to the Azure Container Registry via Azure CLI.
 3. The backend and frontend container applications are deployed using the images from the Azure Container Registry. When the server image is deployed, the Azure Database for PostgreSQL is populated by executing the provided [SQL script](https://github.com/Kystverket/IMO-Maritime-Single-Window/blob/master/IMOMaritimeSingleWindow/Server/SqlScripts/Create_and_populate_DB.sql).
 
-To also enable automatic triggers on push changes, please uncomment the commented section.  
+To enable automatic triggers on push changes, please uncomment the commented section in the YAML file. 
 
 ![diagram-export-16 7 2024-10_09_22](https://github.com/user-attachments/assets/72deef8b-f6ac-40f6-ad0c-d7e1620ab619)
 

@@ -46,6 +46,8 @@ In `variables.tf` we configure:
 
 Both the application name and the environment variables defines the names of the resources used to build to app environment in Azure. 
 
+## Github Secrets
+
 # Github Actions Workflows
 
 The overall workflow for a given Terraform workspace chosen manually before running the actions:

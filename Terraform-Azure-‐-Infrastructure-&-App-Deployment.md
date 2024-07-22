@@ -33,7 +33,7 @@ For detailed instructions, refer to the following guides:
 
 It is important to note that the environment in the GitHub Action Workflow YAML files includes `dev-preview` as default as the environment. Therefore, ensure you have set an environment name like that, or you can change the environment to correspond with the one you set in Azure when creating the Federated Credential.
 
-**NOTE**: The pipelines assume that you have set the Azure IDs as variables in GitHub, not secrets in GitHub.
+**NOTE**: The Github Worklflows assume that you have set the Azure IDs as variables in GitHub, not secrets in GitHub.
 
 # Setup
 

@@ -65,7 +65,7 @@ The overall workflow for a given Terraform workspace chosen manually before runn
 
 The GitHub Actions workflow automates the Terraform deployment process manually from the Actions tab selecting a workspace. 
 
-**NOTE**: This workflow can also be triggered by code changes that are pushed in the `terraform/` folder and/or the `.github/workflows` folder. The default workspace in this case is dev-preview. To enable this, please uncomment: 
+This workflow can also be triggered automatically by code changes that are pushed in the `terraform/` folder and/or the `.github/workflows` folder. The default workspace in this case is dev-preview. To enable this, please uncomment the following section in the `workflows/apply_infra.yaml` file: 
 ```
 on:
   # If you want to run the actions automatically on push to the main/master branch, uncomment:
@@ -91,20 +91,18 @@ on:
 
 ![image](https://github.com/user-attachments/assets/d7f45f22-37ba-4d3b-96b3-34ee73c62e30)
 
-
-This workflow handles building, pushing Docker images, and deploying container apps. 
+This workflow (`workflows/build_and_push_images.yaml`) handles building, pushing Docker images, and deploying container apps. 
 1. Docker CLI og Docker Buildx are used to build Docker images. 
 2. These images are pushed to the Azure Container Registry via Azure CLI.
 3. The backend and frontend container applications are deployed using the images from the Azure Container Registry. When the server image is deployed, the Azure Database for PostgreSQL is populated by executing the provided [SQL script](https://github.com/Kystverket/IMO-Maritime-Single-Window/blob/master/IMOMaritimeSingleWindow/Server/SqlScripts/Create_and_populate_DB.sql).
 
-![diagram-export-16 7 2024-10_09_22](https://github.com/user-attachments/assets/72deef8b-f6ac-40f6-ad0c-d7e1620ab619)
+To also enable automatic triggers on push changes, please uncomment the commented section.  
 
+![diagram-export-16 7 2024-10_09_22](https://github.com/user-attachments/assets/72deef8b-f6ac-40f6-ad0c-d7e1620ab619)
 
 ## 3. Destroy Infrastructure
 
 For destroying the infrastructure to a corresponding Terraform workspace you can trigger the process manually from the Actions tab.
-
-**NOTE**: This workflow is also triggered by code changes that are pushed in the `.github/workflows/destroy_infra.yaml` file. The default workspace in this case is dev-preview. 
 
 # Architecture of IMO-MSW Deployment
 

@@ -1,12 +1,10 @@
-# Infrastructure Deployment in Azure 
-
-## Introduction
+# Introduction
 
 This guide explains how our Terraform and GitHub Actions setup works to deploy an environment for our application consisting of two container apps: a frontend and a backend. The setup is designed for dynamic configuration of deployment environment using Terraform workspaces. 
 
-## Prerequisites 
+# Prerequisites 
 
-#### Resource group for storing the Terraform states
+### Resource group for storing the Terraform states
 It is required that you have a seperate resource group to store the Terraform states. The names of the resource group and the resources are used in the Terraform file provided in this repository. 
 
 In Azure portal:
@@ -14,7 +12,7 @@ In Azure portal:
   * **Storage account**: _stimomswterraform_
     * **Container**: _tfstates_
 
-#### User-Assigned Managed Identity for Github Actions
+### User-Assigned Managed Identity for Github Actions
 To enable GitHub Actions to connect to Azure securely, you need to grant the appropriate permissions using a User-Assigned Managed Identity.
 
 For detailed instructions, refer to the following guides:
@@ -23,9 +21,9 @@ For detailed instructions, refer to the following guides:
 * [Microsoft Documentation: Connecting GitHub Actions to Azure](https://learn.microsoft.com/en-us/azure/developer/github/connect-from-azure?tabs=azure-portal%2Clinux)
 * [Your Azure Coach: Using GitHub Actions with User-Assigned Managed Identity](https://yourazurecoach.com/2022/12/29/use-github-actions-with-user-assigned-managed-identity/)
 
-## Terraform Setup
+# Terraform Setup
 
-### Variables, Local, and Backend Configuration
+## Variables, Local, and Backend Configuration
 ```
 IMO-Maritime-Single-Window/
 ├── BuildFrontend.bat
@@ -48,20 +46,20 @@ In `variables.tf` we configure:
 
 Both the application name and the environment variables defines the names of the resources used to build to app environment in Azure. 
 
-## Github Actions Workflows
+# Github Actions Workflows
 
 The overall workflow for a given Terraform workspace chosen manually before running the actions:
 1. **Deploy Infrastructure**: Deploy the Terraform infrastructure to Azure
 2. **Deploy Images**: Build and push frontend and backend images to the container registry, and deploy the images to the respective container apps.
 3. **Destroy**: If necessary, destroy every resource and resource group corresponding to the given workspace.
 
-### 1. Terraform Infrastructure Workflow
+## 1. Terraform Infrastructure Workflow
 
 The GitHub Actions workflow automates the Terraform deployment process manually from the Actions tab selecting a workspace. 
 
 **NOTE**: This workflow is also triggered by code changes that are pushed in the `terraform/` folder and/or the `.github/workflows` folder. The default workspace in this case is dev-preview.  
 
-### 2. Docker Build, Push, and Deploy Workflow
+## 2. Docker Build, Push, and Deploy Workflow
 
 ![image](https://github.com/user-attachments/assets/d7f45f22-37ba-4d3b-96b3-34ee73c62e30)
 
@@ -74,12 +72,12 @@ This workflow handles building, pushing Docker images, and deploying container a
 ![diagram-export-16 7 2024-10_09_22](https://github.com/user-attachments/assets/72deef8b-f6ac-40f6-ad0c-d7e1620ab619)
 
 
-### 3. Destroy Infrastructure
+## 3. Destroy Infrastructure
 
 For destroying the infrastructure to a corresponding Terraform workspace you can trigger the process manually from the Actions tab.
 
 **NOTE**: This workflow is also triggered by code changes that are pushed in the `.github/workflows/destroy_infra.yaml` file. The default workspace in this case is dev-preview. 
 
-## Architecture of IMO-MSW Deployment
+# Architecture of IMO-MSW Deployment
 
 ![diagram-export-19 7 2024-16_00_04](https://github.com/user-attachments/assets/3bac1db7-eb76-4eab-9e99-2f5ca3a7cc36)

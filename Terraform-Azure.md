@@ -67,9 +67,9 @@ The GitHub Actions workflow automates the Terraform deployment process manually 
 
 
 This workflow handles building, pushing Docker images, and deploying container apps. 
-1. Docker CLI og Docker Buildx are used to build Docker images. During the initial build of the backend image, the Azure Database for PostgreSQL is populated running the [SQL-script](https://github.com/Kystverket/IMO-Maritime-Single-Window/blob/master/IMOMaritimeSingleWindow/Server/SqlScripts/Create_and_populate_DB.sql) 
+1. Docker CLI og Docker Buildx are used to build Docker images. 
 2. These images are pushed to the Azure Container Registry via Azure CLI.
-3. The backend and frontend container apps are deployed with these images. 
+3. The backend and frontend container applications are deployed using the images from the Azure Container Registry. When the server image is deployed, the Azure Database for PostgreSQL is populated by executing the provided [SQL script](https://github.com/Kystverket/IMO-Maritime-Single-Window/blob/master/IMOMaritimeSingleWindow/Server/SqlScripts/Create_and_populate_DB.sql).
 
 ![diagram-export-16 7 2024-10_09_22](https://github.com/user-attachments/assets/72deef8b-f6ac-40f6-ad0c-d7e1620ab619)
 

@@ -21,6 +21,8 @@ For detailed instructions, refer to the following guides:
 * [Microsoft Documentation: Connecting GitHub Actions to Azure](https://learn.microsoft.com/en-us/azure/developer/github/connect-from-azure?tabs=azure-portal%2Clinux)
 * [Your Azure Coach: Using GitHub Actions with User-Assigned Managed Identity](https://yourazurecoach.com/2022/12/29/use-github-actions-with-user-assigned-managed-identity/)
 
+**NOTE**: The pipelines assume that you have set the Azure IDs as variables in GitHub, not secrets in GitHub.
+
 # Setup
 
 ## Terraform: Variables and Backend Configuration
@@ -44,9 +46,11 @@ In `variables.tf` we configure:
 * The location of the Azure environment.
 * The application name.
 
-Both the application name and the environment variables defines the names of the resources used to build to app environment in Azure. 
+**Both the application name and the environment variables defines the names of the resources used to build to app environment in Azure.** 
 
-## Github Secrets
+## Github Variables
+
+To configure the application name, specify it in `variables.tf` as noted previously, and also set it in GitHub's variables. If this variable is not defined in GitHub, the default application name "imo-msw" will be applied.
 
 # Github Actions Workflows
 

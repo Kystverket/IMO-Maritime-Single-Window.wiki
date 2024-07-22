@@ -5,14 +5,23 @@ This guide explains how our Terraform and GitHub Actions setup works to deploy a
 # Prerequisites 
 
 ### Resource group for storing the Terraform states
-It is required that you have a seperate resource group to store the Terraform states. The names of the resource group and the resources are used in the Terraform file provided in this repository. 
+For storing the Terraform states, we have decided to store them in a seperate resource group in Azure. 
 
-In Azure portal:
-* **Resource group**: _rg-imo-msw-terraform-common_
-  * **Storage account**: _stimomswterraform_
-    * **Container**: _tfstates_
+This particular setup is explained here:
+* [Backend Configuration](https://developer.hashicorp.com/terraform/language/settings/backends/azurerm)
+* [Store State in Azure](https://learn.microsoft.com/en-us/azure/developer/terraform/store-state-in-azure-storage?tabs=azure-cli)
 
-These variables should match the variables in the `IMO-Maritime-Single-Window/.env.backend` file as well. 
+The names of the resource group and the resources are used in the Terraform file provided in this repository. You can customize these names by changing these variables in the `terraform/main.tf` file
+```
+... 
+backend "azurerm" {
+    resource_group_name  = "rg-imo-msw-terraform-common"
+    storage_account_name = "stimomswterraform"
+    container_name       = "tfstates"
+    key                  = "state.tfstates"
+ }
+...
+```
 
 ### User-Assigned Managed Identity for Github Actions
 To enable GitHub Actions to connect to Azure securely, you need to grant the appropriate permissions using a User-Assigned Managed Identity.
@@ -21,7 +30,6 @@ For detailed instructions, refer to the following guides:
 
 * [Microsoft Documentation: Using GitHub Actions for Infrastructure as Code](https://learn.microsoft.com/en-us/devops/deliver/iac-github-actions)
 * [Microsoft Documentation: Connecting GitHub Actions to Azure](https://learn.microsoft.com/en-us/azure/developer/github/connect-from-azure?tabs=azure-portal%2Clinux)
-* [Your Azure Coach: Using GitHub Actions with User-Assigned Managed Identity](https://yourazurecoach.com/2022/12/29/use-github-actions-with-user-assigned-managed-identity/)
 
 It is important to note that the environment in the GitHub Action Workflow YAML files includes `dev-preview` as default as the environment. Therefore, ensure you have set an environment name like that, or you can change the environment to correspond with the one you set in Azure when creating the Federated Credential.
 

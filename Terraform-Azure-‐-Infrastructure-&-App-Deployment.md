@@ -40,8 +40,6 @@ It is important to note that the environment in the GitHub Action Workflow YAML 
 ## Terraform: App-name & Location
 ```
 IMO-Maritime-Single-Window/
-├── BuildFrontend.bat
-├── CONTRIBUTING.md
 ├── terraform/
 │   ├── modules/
 │   ├── main.tf

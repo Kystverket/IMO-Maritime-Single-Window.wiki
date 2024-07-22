@@ -46,17 +46,14 @@ IMO-Maritime-Single-Window/
 │   ├── variables.tf
 ```
 
-In `main.tf` we start by defining the local variables and setting up the Terraform backend configuration. This includes specifying the Azure Resource Group, Storage Account, and Container used to store the Terraform state files:
-
-* The envionment variable `env` captures the current Terraform workspace.
-* The backend configuration specifies where the Terraform state files are stored.
+In `main.tf` the envionment variable `env` captures the current Terraform workspace.
 
 In `variables.tf` we configure:
 
 * The location of the Azure environment.
 * The application name.
 
-**Both the application name and the environment variables define the names of the resources used to build the app environment in Azure.** 
+**Both the environment variable `env` in `main.tf` and the application name `app` in `variables.tf` define the names of the resources used to build the app environment in Azure.** 
 
 ## Github: App-name & Environment
 

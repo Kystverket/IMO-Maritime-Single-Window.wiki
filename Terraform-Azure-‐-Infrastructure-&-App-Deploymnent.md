@@ -21,6 +21,8 @@ For detailed instructions, refer to the following guides:
 * [Microsoft Documentation: Connecting GitHub Actions to Azure](https://learn.microsoft.com/en-us/azure/developer/github/connect-from-azure?tabs=azure-portal%2Clinux)
 * [Your Azure Coach: Using GitHub Actions with User-Assigned Managed Identity](https://yourazurecoach.com/2022/12/29/use-github-actions-with-user-assigned-managed-identity/)
 
+It is important to note that the environment in the GitHub Action Workflow YAML files includes `dev-preview` as default as the environment. Therefore, ensure you have set an environment name like that, or you can change the environment to correspond with the one you set in Azure when creating the Federated Credential.
+
 **NOTE**: The pipelines assume that you have set the Azure IDs as variables in GitHub, not secrets in GitHub.
 
 # Setup
@@ -48,7 +50,7 @@ In `variables.tf` we configure:
 
 **Both the application name and the environment variables defines the names of the resources used to build to app environment in Azure.** 
 
-## Github Variables: App-name
+## Github: App-name & Environment
 
 To configure the application name, specify it in `variables.tf` as noted previously, and also set it in GitHub's variables. If this variable is not defined in GitHub, the default application name "imo-msw" will be applied.
 

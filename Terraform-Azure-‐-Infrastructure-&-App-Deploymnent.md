@@ -25,7 +25,7 @@ For detailed instructions, refer to the following guides:
 
 # Setup
 
-## Terraform: Variables and Backend Configuration
+## Terraform: App-name & Location
 ```
 IMO-Maritime-Single-Window/
 ├── BuildFrontend.bat
@@ -48,7 +48,7 @@ In `variables.tf` we configure:
 
 **Both the application name and the environment variables defines the names of the resources used to build to app environment in Azure.** 
 
-## Github Variables
+## Github Variables: App-name
 
 To configure the application name, specify it in `variables.tf` as noted previously, and also set it in GitHub's variables. If this variable is not defined in GitHub, the default application name "imo-msw" will be applied.
 

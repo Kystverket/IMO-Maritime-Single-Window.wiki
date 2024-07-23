@@ -130,5 +130,6 @@ For destroying the infrastructure to a corresponding Terraform workspace you can
 
 # Architecture of IMO-MSW Deployment
 
-![diagram-export-19 7 2024-16_00_04](https://github.com/user-attachments/assets/858cf203-3650-4e80-a578-dc5a55b0dc0d)
+
+![diagram-export-23 7 2024-15_19_10](https://github.com/user-attachments/assets/a17870dd-b939-4f41-8e38-cb89a0675161)
 

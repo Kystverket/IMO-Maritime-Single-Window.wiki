@@ -64,7 +64,7 @@ Both the environment variable `env` in `main.tf` and the application name `app` 
 
 ## Github: App-name & Environment
 #### Defining the app name
-To configure the application name, specify it in `variables.tf` as noted previously, and also set it in GitHub's variables with variable name `APP_NAME`. If this variable is not defined in GitHub, the default application name `imo-msw` will be applied as specified in `.github/workflows/build_and_push_images.yaml`:
+To configure the application name, specify it in `terraform/variables.tf` as noted previously, and also set it in GitHub's variables with variable name `APP_NAME`. If this variable is not defined in GitHub, the default application name `imo-msw` will be applied as specified in `.github/workflows/build_and_push_images.yaml`:
 ```
 env:
 ...
@@ -72,7 +72,7 @@ env:
 ...
 ``` 
 
-Therefore, it is important to ensure that the application name in `variables.tf` and the Github variable, default or set, is the same. 
+Therefore, it is important to ensure that the application name in `terraform/variables.tf` and the Github variable, default or set, is the same. 
 
 #### Defining the environment
 In all three YAML files in `.github/workflows/` you need to specify the environment:

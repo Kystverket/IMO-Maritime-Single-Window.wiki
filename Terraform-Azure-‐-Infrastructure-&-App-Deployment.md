@@ -124,8 +124,6 @@ This workflow (`workflows/build_and_push_images.yaml`) handles building, pushing
 
 To enable automatic triggers on push changes, please uncomment the commented section in the YAML file. 
 
-![diagram-export-16 7 2024-10_09_22](https://github.com/user-attachments/assets/72deef8b-f6ac-40f6-ad0c-d7e1620ab619)
-
 ## 3. Destroy Infrastructure
 
 For destroying the infrastructure to a corresponding Terraform workspace you can trigger the process manually from the Actions tab. This YAML file is located in `workflows/destroy_infra.yaml`.

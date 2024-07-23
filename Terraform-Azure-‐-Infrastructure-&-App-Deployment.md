@@ -33,7 +33,15 @@ For detailed instructions, refer to the following guides:
 
 It is important to note that the environment in the GitHub Action Workflow YAML files in `.github/workflows/` is set to `dev-preview`. Ensure you have an environment named like that, or change the environment to match the one you set in Azure when creating the Federated Credential.
 
-**NOTE**: The Github Worklflows assume that you have set the Azure IDs as variables in GitHub, not secrets in GitHub.
+**NOTE**: The Github Worklflows assume that you have set the Azure IDs as variables in GitHub, not secrets in GitHub. As shown the `.github/workflows` YAML-files:
+```
+      ARM_SUBSCRIPTION_ID: ${{ vars.ARM_SUBSCRIPTION_ID }}
+      ARM_CLIENT_ID: ${{ vars.ARM_CLIENT_ID }}
+      ARM_TENANT_ID: ${{ vars.ARM_TENANT_ID }}
+      ARM_USE_OIDC: "true"
+      APP_NAME: ${{vars.APP_NAME || 'imo-msw'}}
+```
+
 
 # Setup
 

@@ -38,8 +38,6 @@ It is important to note that the environment in the GitHub Action Workflow YAML 
       ARM_SUBSCRIPTION_ID: ${{ vars.ARM_SUBSCRIPTION_ID }}
       ARM_CLIENT_ID: ${{ vars.ARM_CLIENT_ID }}
       ARM_TENANT_ID: ${{ vars.ARM_TENANT_ID }}
-      ARM_USE_OIDC: "true"
-      APP_NAME: ${{vars.APP_NAME || 'imo-msw'}}
 ```
 
 

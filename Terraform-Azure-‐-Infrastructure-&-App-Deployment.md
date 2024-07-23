@@ -66,7 +66,6 @@ In `variables.tf` we configure:
 #### Defining the app name
 To configure the application name, specify it in `variables.tf` as noted previously, and also set it in GitHub's variables with variable name `APP_NAME`. If this variable is not defined in GitHub, the default application name `imo-msw` will be applied as specified in `.github/workflows/build_and_push_images.yaml`:
 ```
-...
 env:
 ...
   APP_NAME: ${{vars.APP_NAME || 'imo-msw'}}

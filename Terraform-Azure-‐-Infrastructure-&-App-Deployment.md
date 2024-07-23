@@ -97,13 +97,13 @@ This environment must correspond to the environment you specified in the Federat
 # Github Actions Workflows
 
 The overall workflow for a given Terraform workspace chosen manually before running the actions:
-1. **Deploy Infrastructure**: Deploy the Terraform infrastructure to Azure
+1. **Deploy Infrastructure**: Deploy the Terraform infrastructure to Azure.
 2. **Deploy Images**: Build and push frontend and backend images to the container registry, and deploy the images to the respective container apps.
 3. **Destroy**: If necessary, destroy every resource and resource group corresponding to the given workspace.
 
 ## 1. Terraform Infrastructure Workflow
 
-The GitHub Actions workflow automates the Terraform deployment process manually from the Actions tab selecting a workspace. 
+The GitHub Actions workflow automates the Terraform deployment process manually from the Actions tab selecting a workspace. This initial deployment sets up standard "hello world" images. Consequently, the backend and frontend container apps will initially fail due to incorrect port configurations. However, after completing step 2—deploying the created images—the container apps will be fully operational.
 
 This workflow can also be triggered automatically by code changes that are pushed in the `terraform/` folder and/or the `.github/workflows` folder. The default workspace in this case is dev-preview. To enable this, please uncomment the following section in the `workflows/apply_infra.yaml` file: 
 ```

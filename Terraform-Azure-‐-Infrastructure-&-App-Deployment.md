@@ -35,6 +35,7 @@ It is important to note that the environment in the GitHub Action Workflow YAML 
 
 **NOTE**: The Github Worklflows assume that you have set the Azure IDs as variables in GitHub, not secrets in GitHub. As shown the `.github/workflows` YAML-files:
 ```
+  env:
       ARM_SUBSCRIPTION_ID: ${{ vars.ARM_SUBSCRIPTION_ID }}
       ARM_CLIENT_ID: ${{ vars.ARM_CLIENT_ID }}
       ARM_TENANT_ID: ${{ vars.ARM_TENANT_ID }}

@@ -60,7 +60,7 @@ In `variables.tf` we configure:
 * The location of the Azure environment.
 * The application name.
 
-**Both the environment variable `env` in `main.tf` and the application name `app` in `variables.tf` define the names of the resources used to build the app environment in Azure.** 
+Both the environment variable `env` in `main.tf` and the application name `app` in `variables.tf` define the names of the resources used to build the app environment in Azure.
 
 ## Github: App-name & Environment
 #### Defining the app name

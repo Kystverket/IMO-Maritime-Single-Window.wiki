@@ -67,10 +67,7 @@ To configure the application name, specify it in `variables.tf` as noted previou
 ```
 ...
 env:
-  ARM_SUBSCRIPTION_ID: ${{ vars.ARM_SUBSCRIPTION_ID }}
-  ARM_CLIENT_ID: ${{ vars.ARM_CLIENT_ID }}
-  ARM_TENANT_ID: ${{ vars.ARM_TENANT_ID }}
-  ARM_USE_OIDC: "true"
+...
   APP_NAME: ${{vars.APP_NAME || 'imo-msw'}}
 ...
 ``` 

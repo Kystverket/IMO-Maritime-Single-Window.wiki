@@ -31,7 +31,7 @@ For detailed instructions, refer to the following guides:
 * [Microsoft Documentation: Using GitHub Actions for Infrastructure as Code](https://learn.microsoft.com/en-us/devops/deliver/iac-github-actions)
 * [Microsoft Documentation: Connecting GitHub Actions to Azure](https://learn.microsoft.com/en-us/azure/developer/github/connect-from-azure?tabs=azure-portal%2Clinux)
 
-It is important to note that the environment in the GitHub Action Workflow YAML files in `.github/workflows/` is set to `dev-preview`. Therefore, ensure you have set an environment name like that, or you can change the environment to correspond with the one you set in Azure when creating the Federated Credential.
+It is important to note that the environment in the GitHub Action Workflow YAML files in `.github/workflows/` is set to `dev-preview`. Ensure you have an environment named like that, or change the environment to match the one you set in Azure when creating the Federated Credential.
 
 **NOTE**: The Github Worklflows assume that you have set the Azure IDs as variables in GitHub, not secrets in GitHub.
 

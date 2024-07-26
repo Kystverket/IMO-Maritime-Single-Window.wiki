@@ -73,21 +73,6 @@ env:
 
 Therefore, it is important to ensure that the application name in `terraform/variables.tf` and the Github variable, default or set, is the same. 
 
-#### Defining the environment
-In all three YAML files in `.github/workflows/` you need to specify the environment:
-
-```
-...
-jobs:
-  terraform:
-    name: 'Terraform'
-    runs-on: ubuntu-latest
-    environment: dev-preview
-...
-```
-
-This environment must correspond to the environment you specified in the Federated Credentials.
-
 # Github Actions Workflows
 
 The overall workflow for a given Terraform workspace chosen manually before running the actions:
@@ -99,18 +84,6 @@ The overall workflow for a given Terraform workspace chosen manually before runn
 
 The GitHub Actions workflow automates the Terraform deployment process manually from the Actions tab selecting a workspace. This initial deployment sets up standard "hello world" images. Consequently, the backend and frontend container apps will initially fail due to incorrect port configurations. However, after completing step 2—deploying the created images—the container apps will be fully operational.
 
-This workflow can also be triggered automatically by code changes that are pushed in the `terraform/` folder and/or the `.github/workflows` folder. The default workspace in this case is dev-preview. To enable this, please uncomment the following section in the `workflows/apply_infra.yaml` file: 
-```
-on:
-  # If you want to run the actions automatically on push to the main/master branch, uncomment:
-  # push:
-  #   branches: 
-  #     - your_branch_name
-  #   paths:
-  #     - 'terraform/**'
-  #     - '.github/workflows/**'
-...
-```
 
 ## 2. Docker Build, Push, and Deploy Workflow
 

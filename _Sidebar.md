@@ -6,5 +6,5 @@
 <br>
 [a look under the hood](https://github.com/Fundator/IMO-Maritime-Single-Window/files/2861904/WIKI.-.MSW.tech.doc.pdf)
 <br>
-<a href="https://imo-msw-demo01.azurewebsites.net/assets/files/imo_msw_guide.pdf" target="_blank">Preliminary User Guide </a>
+<a href="https://preview.imo-msw-dev.kystverket.cloud/assets/files/imo_msw_guide.pdf" target="_blank">Preliminary User Guide </a>
 (PDF) <br>
